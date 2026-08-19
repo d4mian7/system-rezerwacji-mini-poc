@@ -1,0 +1,14 @@
+# zależności — instalowane przez npm install, nigdy do repo
+node_modules/
+
+# artefakty builda
+dist/
+build/
+
+# sekrety i konfiguracja lokalna
+.env
+.env.*
+
+# systemowe
+.DS_Store
+Thumbs.db
